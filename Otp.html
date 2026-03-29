@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Otp</title>
+    <style>
+         body{
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items:center ;
+            background: linear-gradient(#667eea, #764ba2);
+        }
+        .otp{
+              background: white;
+            border-radius: 10px;
+            text-align: center;
+            padding: 25px;
+            width: 280px;
+            border-radius: 10px;
+        }
+        .otpverification{
+      display: flex;
+      justify-content: space-between;
+      margin: 15px;
+        }
+        .otpverification input{
+            width: 50px;
+            height: 50px;
+            text-align: center;
+            font-size: 18px;
+            border: 1px solid black;
+            border-radius: 5px;
+        }
+         .otpverification input:focus{
+            border-color: #667eea;
+            outline: none;
+         }
+         button{
+            width: 100%;
+            padding: 10px;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 5px;
+         }
+         button:hover{
+            background: #5a67d8;
+         }
+         a{
+            display: block;
+            margin-top: 10px;
+            text-decoration: none;
+            color: #667eea;
+         }
+    </style>
+</head>
+<body>
+    <div class="otp">
+        <h2>Verify OTP</h2>
+        <P>Enter the 4-digit code</P>
+         <form>
+            <div class="otpverification">
+                <input type="number" maxlength="1">
+                                <input type="number" maxlength="1">
+                <input type="number" maxlength="1">
+                <input type="number" maxlength="1">
+            </div>
+            <button type="submit">Verify</button>
+            <a href="./Otp.html">Resend OTP</a>
+         </form>
+    </div>
+    
+</body>
+</html>

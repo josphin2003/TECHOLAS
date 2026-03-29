@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <style>
+        body{
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items:center ;
+            background: linear-gradient(#667eea, #764ba2);
+        }
+        .login{
+            background: white;
+            border-radius: 10px;
+            text-align: center;
+            padding: 25px;
+            width: 280px;
+            /* border: 1px solid black; */
+            border-radius: 10px;
+        }
+        input{
+            width: 90%;
+            margin: 10px 0;
+            border: 1px solid black;
+            border-radius: 5px;
+            padding: 5px;
+
+        }
+        input:focus{
+           
+            outline: none;
+        }
+        button{
+            width: 100%;
+            padding: 10px;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+        button:hover {
+            background: #5a67d8;
+        }
+        a{
+             display: block;
+  margin-top: 10px;
+  font-size: 14px;
+  color: #667eea;
+  text-decoration: none;
+        }
+        input:invalid{
+            border-color: red;
+        }
+        input:valid{
+            border-color: green;
+        }
+      
+    </style>
+</head>
+<body>
+    <div class="login">
+        <h2>Login</h2>
+        <form action="./Otp.html">
+            <input type="email" placeholder="Email">
+            <input type="password" placeholder="password">
+            
+            <button type="submit"    >Login</button>
+           
+            <a href="./Forget.html">Forgot Password</a>
+        </form>
+    </div>
+</body>
+</html>
